@@ -12,8 +12,8 @@ module.exports = function (config) {
     webpack: {
       devtool: 'inline-source-map',
       mode: 'development',
-      node: {
-        fs: "empty"
+      resolve: {
+        fallback: { util: false }
       },
       module: {
         rules: [

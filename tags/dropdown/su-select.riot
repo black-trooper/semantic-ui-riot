@@ -1,4 +1,4 @@
-<su-select class="ui selection dropdown" value="{ state.value }" label="{ state.label }" changed="{ changed }"
+<su-select class="ui selection dropdown" value="{ state.value }" label="{ state.label }" changed="{ changed ? 'changed' : null }"
   id="{ su_id }">
   <select onchange="{ onChange }" onblur="{ onBlur }" class="{ state.default ? 'default' : '' } text">
     <option each="{ item in state.items }" value="{ item.value }" if="{ !item.items }">

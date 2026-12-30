@@ -1,4 +1,4 @@
-<su-tab class="ui { state.tabset_classes } { state.classes } { state.active ? 'active' : '' } tab" id="{ su_id }">
+<su-tab class="ui { state.tabset_classes } { state.classes } { state.active ? 'active' : '' } tab" id="{ su_id }" label="{ props.label }" title-class="{ props.titleClass }">
   <template if="{ state.mounted }">
     <slot />
   </template>

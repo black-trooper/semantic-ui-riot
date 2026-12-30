@@ -1,4 +1,4 @@
-<su-rating class="ui rating { props.class }" value="{ state.value }" changed="{ changed }" id="{ su_id }">
+<su-rating class="ui rating { props.class }" value="{ state.value }" changed="{ changed ? 'changed' : null }" id="{ su_id }">
   <i class="icon { item.active ? 'active' : '' } { item.selected ? 'selected' : '' }" each="{ item in state.items }"
     onclick="{ () => onClick(item) }" onmouseover="{ () => onMouseover(item) }" onmouseout="{ onMouseout }"></i>
 

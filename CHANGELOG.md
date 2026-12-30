@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+##  [Unreleased]
+
+### Changed
+- Updated the build environment to Riot 10 / webpack 5.
+
+### Fixed
+- Fixed an issue where components did not work properly with Riot 9 and 10.
+
 ##  [2.5.3] - 2023-07-19
 
 ### Fixed

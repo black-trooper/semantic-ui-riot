@@ -1,7 +1,7 @@
 <su-dropdown class="ui selection dropdown { state.classes }" onclick="{ onToggle }" onfocus="{ onFocus }"
   onmousedown="{ onMousedown }" onmouseup="{ onMouseup }" onblur="{ onBlur }" onkeydown="{ onKeydown }"
   onkeyup="{ onKeyup }" tabindex="{ props.search ? -1 : tabindex }" value="{ props.multiple ? viewValue : state.value }"
-  label="{ state.label }" changed="{ changed }" id="{ su_id }">
+  label="{ state.label }" changed="{ changed ? 'changed' : null }" id="{ su_id }">
   <i class="dropdown icon"></i>
   <input class="search" autocomplete="off" tabindex="{ tabindex }" if="{ props.search }" oninput="{ onInput }"
     onclick="{ stopPropagation }" onfocus="{ onFocus }" onblur="{ onBlur }" readonly="{ readonly }" />
