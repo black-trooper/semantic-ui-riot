@@ -1,4 +1,4 @@
-<su-datepicker value="{ state.value }" formatted-value="{ state.formattedValue }" changed="{ changed }" id="{ su_id }">
+<su-datepicker class="{ props.class }" value="{ state.value }" formatted-value="{ state.formattedValue }" changed="{ changed ? 'changed' : null }" id="{ su_id }">
   <div class="ui { popup ? 'dropdown' : '' } { upward ? 'upward' : '' }">
     <div class="ui action input { disabled }" if="{ popup }">
       <input type="text" placeholder="{ props.placeholder }" onchange="{ onChangeInput }" tabindex="{ tabIndex }" readonly="{ readOnly }" />

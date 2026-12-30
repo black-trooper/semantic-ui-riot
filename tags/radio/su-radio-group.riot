@@ -1,4 +1,4 @@
-<su-radio-group value="{ state.value }" changed="{ changed }" id="{ su_id }">
+<su-radio-group value="{ state.value }" changed="{ changed ? 'changed' : null }" id="{ su_id }">
   <slot />
 
   <script>
@@ -86,7 +86,7 @@
         return
       }
       const radio = element[Object.getOwnPropertySymbols(element).find(symbol => symbol.toString() === 'Symbol(riot-component)')]
-      radio.state.checked = value == element.getAttribute('value')
+      radio.update({ checked: value == element.getAttribute('value') })
     }
 
     function initializeChild(radio, uid) {

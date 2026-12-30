@@ -1,4 +1,4 @@
-<su-checkbox class="ui checkbox { props.class }" checked="{ state.checked }" changed="{ changed }" id="{ su_id }">
+<su-checkbox class="ui checkbox { props.class }" name="{ props.name }" value="{ props.value }" checked="{ state.checked }" changed="{ changed ? 'changed' : null }" id="{ su_id }">
   <input type="checkbox" checked="{ state.checked }" onclick="{ onClick }" disabled="{ disabled }" id="{ su_id }-input" />
   <label if="{ !props.label }" for="{ su_id }-input"><slot /></label>
   <label if="{ props.label }" for="{ su_id }-input">{ props.label }</label>
