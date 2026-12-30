@@ -1,5 +1,5 @@
 import observable from '@riotjs/observable'
-import * as compiler from '@riotjs/compiler'
+import * as compiler from '@riotjs/compiler/essential'
 
 const GLOBAL_REGISTRY = '__riot_registry__'
 window[GLOBAL_REGISTRY] = {}
@@ -53,19 +53,12 @@ export function init(riot) {
       component.obs.trigger(`su-loading`, visible)
     }
   })
-
-  compiler.registerPostprocessor(function (code) {
-    return {
-      code: `(function (global){${code}})(this)`.replace('export default', 'return'),
-      map: {}
-    }
-  })
 }
 
 export function compile(tag, tagName = 'app') {
   const { code } = compiler.compile(tag)
 
-  globalEval(`window.${GLOBAL_REGISTRY}['${tagName}'] = ${code}`)
+  globalEval(`window.${GLOBAL_REGISTRY}['${tagName}'] = (function () {${code.replace('export default', 'return')}})()`)
   return window[GLOBAL_REGISTRY][tagName]
 }
 

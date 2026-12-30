@@ -22,7 +22,7 @@ module.exports = (env, argv) => {
               loader: '@riotjs/webpack-loader',
               options: {
                 type: 'es6', // transpile the riot tags using babel
-                hot: true
+                hot: Boolean(argv.hot)
               }
             }
           ]
